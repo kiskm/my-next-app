@@ -5,14 +5,18 @@ import React, { useActionState, useState } from "react"
 import { z } from "zod"
 
 export const ContactForm = () => {
+    // 送信押下時のバリデーション(サーバーサイド)
     const [state, formAction] = useActionState(submitContactForm, {
         success: false,
         errors: {}
     })
 
+    // フォームのフォーカスアウト時のバリデーション(クライアントサイド)
     const [clientErrors, setClientErrors] = useState({name: '', email: ''})
 
+    // フォーカスアウト時の動作
     const handleBlur = (e: React.FocusEvent<HTMLInputElement>) => {
+        // e.targetオブジェクトからnameとvalueプロパティを取り出して同名の変数に代入する
         const { name, value } = e.target
 
         try{
@@ -24,18 +28,20 @@ export const ContactForm = () => {
 
             // エラーがなければ中身をクリアする
             setClientErrors(prev=>({
+                // 以前の状態を取得して空にする
                 ...prev,
                 [name]: ''
             }))
         } catch(error){
             if(error instanceof z.ZodError){
+                // 最初のエラーを表示する
                 const errorMessage = error.errors[0]?.message || ''
                 setClientErrors( prev => ({
                     ...prev,
                     [name]: errorMessage
                 }))
             }
-         }
+        }
     }
 
     return (
