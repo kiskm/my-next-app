@@ -2,7 +2,7 @@
 // use clientをつけるとその配下のコンポーネントは自動的にRCCになる
 import { useState } from "react"
 
-export default function ClientComponent() {
+export const ClientComponent = () => {
   const [ count, setCount ] = useState(0)
     console.log('Client')
   return (
@@ -12,3 +12,4 @@ export default function ClientComponent() {
     </div>
   )
 }
+export default ClientComponent;

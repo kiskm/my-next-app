@@ -1,7 +1,7 @@
 import Image from "next/image"
 export const dynamic = 'force-dynamic' // SSR強制
 
-export const SSRPage = async() => {
+export const SSRPage = async () => {
     const res = await fetch('https://dog.ceo/api/breeds/image/random', {
         cache: 'no-store'
     })
@@ -18,5 +18,4 @@ export const SSRPage = async() => {
     </div>
   )
 }
-
 export default SSRPage;

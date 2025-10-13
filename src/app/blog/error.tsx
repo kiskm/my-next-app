@@ -1,6 +1,7 @@
 'use client'
-export default function error() {
+export const error = () => {
   return (
     <div>エラーが発生しました</div>
   )
 }
+export default error;

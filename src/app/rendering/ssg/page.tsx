@@ -1,6 +1,6 @@
 import Image from "next/image"
 
-export default async function SSGPage() {
+export const SSGPage = async () => {
     const res = await fetch('https://dog.ceo/api/breeds/image/random')
 
     const resJson = await res.json()
@@ -15,3 +15,4 @@ export default async function SSGPage() {
     </div>
   )
 }
+export default SSGPage;

@@ -1,9 +1,10 @@
 import ContactForm from "@/components/ContactForm"
 
-export default function ContactPage() {
+export const ContactPage = () => {
   return (
     <div>
         <ContactForm />
     </div>
   )
 }
+export default ContactPage;

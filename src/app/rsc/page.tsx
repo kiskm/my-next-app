@@ -1,7 +1,7 @@
 import ClientComponent from "@/components/ClientComponent"
 import Link from "next/link"
 
-export default function ServerComponent() {
+export const ServerComponent = () => {
   console.log('Server')
   // 基本はRSCインタラクティブ(ユーザーイベント等)な機能の箇所だけRCC
   // 大きなRSCの中に小さなRCCを配置する
@@ -13,3 +13,4 @@ export default function ServerComponent() {
     </div>
   )
 }
+export default ServerComponent;

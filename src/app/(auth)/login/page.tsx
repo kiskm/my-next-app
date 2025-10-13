@@ -1,5 +1,6 @@
-export default function LoginPage() {
+export const LoginPage = () => {
   return (
     <div>ログイン</div>
   )
 }
+export default LoginPage;

@@ -1,5 +1,6 @@
-export default function loading() {
+export const loading = () => {
   return (
     <div>Loading...</div>
   )
 }
+export default loading;

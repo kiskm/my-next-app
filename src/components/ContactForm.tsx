@@ -83,7 +83,6 @@ export const ContactForm = () => {
             </div>
         </form>
     </div>
-  )
+    )
 }
-
 export default ContactForm;

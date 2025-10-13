@@ -20,7 +20,7 @@ const fetchArticles = async() => {
     return articles
 }
 
-export default async function BlogPage() {
+export const BlogPage = async () => {
     const articles = await fetchArticles()
   return (
     <div>
@@ -34,3 +34,4 @@ export default async function BlogPage() {
     </div>
   )
 }
+export default BlogPage;

@@ -1,7 +1,7 @@
 import Image from "next/image"
 export const revalidate = 10
 
-export default async function ISRPage() {
+export const ISRPage = async () => {
     const res = await fetch('https://dog.ceo/api/breeds/image/random', {
         next: { revalidate: 10 }
     })
@@ -18,3 +18,4 @@ export default async function ISRPage() {
     </div>
   )
 }
+export default ISRPage;

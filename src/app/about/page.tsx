@@ -1,5 +1,6 @@
-export default function Aboutpage() {
+export const Aboutpage = () => {
   return (
     <div>About</div>
   )
 }
+export default Aboutpage;

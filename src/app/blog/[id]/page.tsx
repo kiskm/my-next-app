@@ -5,14 +5,14 @@ type Params = {
     }>
 }
 
-export async function generateMetadata({params}: Params){
+export const generateMetadata = async ({params}: Params) => {
   const { id } = await params
   return {
     title: `ブログ記事ID: ${id}です`
   }
 }
 
-export default async function page({params}: Params) {
+export const page = async ({params}: Params) => {
 //   console.log(params)
   const { id } = await params
   return (
@@ -21,3 +21,4 @@ export default async function page({params}: Params) {
     </div>
   )
 }
+export default page;
